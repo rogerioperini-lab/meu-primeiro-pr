@@ -14,4 +14,10 @@ from hello import saudacao
 print(saudacao("Mundo"))
 ```
 
-Este é um projeto de exemplo, criado apenas para fins de aprendizaje sobre Git e GitHub.
+Este é um projeto de exemplo, criado apenas para fins de aprendizado sobre Git e GitHub.
+
+## Testes
+
+```
+pytest test_hello.py
+```
